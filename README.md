@@ -86,4 +86,4 @@ Elias Lehner, Dominik Trebo, Christoffer Trebo, Stefan Geyer and Jakob Lesny dev
 
 SegQ is available under the [MIT License](LICENSE). The [third-party notices](THIRD_PARTY_NOTICES.md) explain dataset attribution, model provenance and separate dependency licenses.
 
-[Cite SegQ](CITATION.cff) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+[Cite SegQ](CITATION.cff) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
