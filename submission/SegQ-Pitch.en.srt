@@ -1,0 +1,171 @@
+1
+00:00:00,440 --> 00:00:02,520
+Welcome to Segmentation Q.
+
+2
+00:00:02,620 --> 00:00:05,550
+We chose Challenge 1.8.
+
+3
+00:00:05,850 --> 00:00:08,480
+Our problem was that we get
+
+4
+00:00:08,520 --> 00:00:12,530
+three different segmentation masks
+
+5
+00:00:12,580 --> 00:00:15,100
+from three different models.
+
+6
+00:00:15,320 --> 00:00:17,260
+And then we have to decide.
+
+7
+00:00:17,310 --> 00:00:20,860
+Which one of the segmentation masks
+would you trust?
+
+8
+00:00:21,180 --> 00:00:23,240
+We thought that for a proof of concept
+
+9
+00:00:23,280 --> 00:00:25,580
+we want to start with the 2D dataset
+
+10
+00:00:25,640 --> 00:00:28,270
+and then extend it to the 3D version.
+
+11
+00:00:28,320 --> 00:00:31,270
+So the main focus was
+the 2D dataset after all,
+
+12
+00:00:31,320 --> 00:00:34,360
+and it’s provided as follows.
+
+13
+00:00:34,560 --> 00:00:36,030
+We get the image
+
+14
+00:00:36,080 --> 00:00:39,290
+and then also four different masks.
+
+15
+00:00:39,850 --> 00:00:42,960
+Our architecture consists of a classifier
+
+16
+00:00:43,010 --> 00:00:46,360
+whose job it is to predict
+the single best element,
+
+17
+00:00:46,600 --> 00:00:49,340
+and then a regressor that is used
+
+18
+00:00:49,410 --> 00:00:52,100
+to rank all the rest.
+
+19
+00:00:52,390 --> 00:00:55,430
+This approach worked well
+for the first task,
+
+20
+00:00:55,480 --> 00:00:58,740
+which was finding a proofread version
+
+21
+00:00:58,790 --> 00:01:02,070
+in a pool of AI-generated segmentations.
+
+22
+00:01:02,270 --> 00:01:04,490
+We also included a spatial map
+
+23
+00:01:04,540 --> 00:01:07,170
+to flag regions
+where the predictions disagree.
+
+24
+00:01:07,520 --> 00:01:10,540
+We trained our model on 125 images
+
+25
+00:01:10,590 --> 00:01:14,180
+and used another 25 for validation.
+
+26
+00:01:14,650 --> 00:01:18,240
+Then SegQ correctly identified
+the expert mask
+
+27
+00:01:18,290 --> 00:01:20,740
+in 24 out of 25 cases.
+
+28
+00:01:21,050 --> 00:01:24,930
+It also ranked all four masks
+in 20 cases correctly.
+
+29
+00:01:25,260 --> 00:01:27,890
+Here we are particularly interested
+
+30
+00:01:27,940 --> 00:01:30,010
+in the yellow boxes you can see here.
+
+31
+00:01:30,350 --> 00:01:32,780
+Using only three prediction models,
+
+32
+00:01:32,860 --> 00:01:35,980
+we selected 38 regions for review.
+
+33
+00:01:36,160 --> 00:01:39,540
+Together they covered just under 10%
+of the image,
+
+34
+00:01:39,590 --> 00:01:42,380
+yet contained over 84%
+
+35
+00:01:42,430 --> 00:01:45,150
+of the segmentation errors on average.
+
+36
+00:01:45,810 --> 00:01:48,940
+Our goal is to give a microscopy expert
+
+37
+00:01:48,990 --> 00:01:50,720
+a reliable starting point.
+
+38
+00:01:51,200 --> 00:01:53,880
+Our hope is that experts
+
+39
+00:01:53,930 --> 00:01:55,510
+can find more errors
+
+40
+00:01:55,560 --> 00:01:57,990
+or correct more images in a shorter time.
+
+41
+00:01:58,070 --> 00:01:59,710
+Thank you for your attention.

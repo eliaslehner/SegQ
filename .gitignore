@@ -32,6 +32,14 @@ key.csv
 *.ckpt
 *.joblib
 
+# Keep raw meeting recordings and drafts out of the release.
+GMT*_Recording*.mp4
+GMT*_Recording*.m4a
+/submission/*
+!/submission/SegQ-Summary.pdf
+!/submission/SegQ-Pitch.mp4
+!/submission/SegQ-Pitch.en.srt
+
 # Publish only the documented research files and final rankings.
 /research/**
 !/research/**/

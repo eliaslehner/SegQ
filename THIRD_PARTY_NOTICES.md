@@ -4,7 +4,7 @@
 
 The [MIT License](LICENSE) covers the SegQ team's original software and documentation. For the fitted model and ranking tables, the grant covers only the team's own contributions. Retain the copyright and permission notice when distributing copies or substantial portions of the software.
 
-The source datasets, third-party libraries and cited publications retain their own terms. Download the datasets separately. This distribution excludes source images, masks, dataset archives and the FIB-SEM answer key.
+The source datasets, third-party libraries and cited publications retain their own terms. Download the datasets separately. This distribution excludes raw microscopy files, dataset archives and the FIB-SEM answer key.
 
 ## Microscopy data
 
@@ -13,6 +13,8 @@ The source datasets, third-party libraries and cited publications retain their o
 Casper Berger and Michele Darrow (2026). [Machine Learning for Microscopy Hackathon 3 dataset: Evaluating performance of machine-learning based cryo-FIB lamella segmentation](https://doi.org/10.5281/zenodo.24786597). Zenodo. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 We grouped the public image identifiers into [batches](splits/fibsem.csv), computed features from images and masks, and used 125 public answers to train the [E1 ranker](research/MODEL_CARD.md). The [training manifest](research/four-combined/freeze.json) records the inputs and checksums. SegQ reports aggregate measurements from the public data.
+
+The [project summary](submission/SegQ-Summary.pdf) and [video pitch](submission/SegQ-Pitch.mp4) show examples adapted from Berger and Darrow's images and masks under CC BY 4.0. We cropped the images, adjusted contrast and added color overlays, review tiles and annotations. The soundtrack uses excerpts from our team's TU Wien presentation. The [English captions](submission/SegQ-Pitch.en.srt) follow the edited audio.
 
 When sharing material covered by CC BY 4.0, credit the creators, link to the source and license, and indicate any changes. The authors also specify a [challenge rule](challenge.md) prohibiting use of Zenodo 21804785 to identify the corrected masks.
 

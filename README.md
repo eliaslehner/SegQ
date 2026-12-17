@@ -4,6 +4,8 @@
 
 SegQ ranks microscopy segmentation masks and shows reviewers where to look for errors. We focus on 2D cryo-FIB-SEM images of lamellae for [Challenge 1.8](challenge.md) at the [Machine Learning for Microscopy Hackathon 3](https://kaliningroup.github.io/mic_hackathon_3/).
 
+**Hackathon submission** · [Two-page summary (PDF)](submission/SegQ-Summary.pdf) · [Two-minute pitch (MP4)](submission/SegQ-Pitch.mp4) · [English captions (SRT)](submission/SegQ-Pitch.en.srt) · [3D rankings](#3d-volume-rankings)
+
 [GitHub](https://github.com/eliaslehner/SegQ) · [Model card](research/MODEL_CARD.md) · [Methods and results](research/README.md) · [Valency MCP](research/valency.md) · [MIT license](LICENSE)
 
 ## Results on 2D images

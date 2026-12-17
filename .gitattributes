@@ -6,3 +6,6 @@ splits/fibsem.csv text eol=lf
 research/volumes/recapture/*/submission/*.csv text eol=lf
 research/four-combined/freeze.json text eol=lf
 *.joblib binary
+submission/*.pdf binary
+submission/*.mp4 binary
+submission/*.srt text eol=lf
