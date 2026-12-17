@@ -1,0 +1,67 @@
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local assistant instructions and workspace configuration
+AGENTS.md
+CLAUDE.md
+.codex/
+.agents/
+.claude/
+
+# Keep data, per-image results and experiment archives local.
+/data/
+/runs/
+/demo/
+/presentation/
+/notebooks/
+/segq-*/
+key.csv
+*train-only.csv
+*.tif
+*.tiff
+*.zip
+*.ipynb
+*.npz
+*.npy
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.joblib
+
+# Publish only the documented research files and final rankings.
+/research/**
+!/research/**/
+!/research/README.md
+!/research/MODEL_CARD.md
+!/research/valency.md
+!/research/four-combined/README.md
+!/research/four-combined/freeze.json
+!/research/four-combined/model.joblib
+!/research/volumes/recapture/README.md
+!/research/volumes/recapture/cryo/submission/CryoET[0-9][0-9][0-9].csv
+!/research/volumes/recapture/placenta/submission/WL[0-9][0-9][0-9].csv
+
+# Python environments, builds, caches, and secrets
+/.venv/
+/.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.env
+.env.*
+
+# JavaScript dependencies
+node_modules/

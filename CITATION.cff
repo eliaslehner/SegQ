@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+title: 'SegQ: Reference-Free Microscopy Segmentation Quality Assessment'
+message: If you use SegQ, please cite this software and the datasets you used.
+type: software
+version: 1.0.0
+authors:
+- given-names: Elias
+  family-names: Lehner
+- given-names: Dominik
+  family-names: Trebo
+- given-names: Christoffer
+  family-names: Trebo
+- given-names: Stefan
+  family-names: Geyer
+- given-names: Jakob
+  family-names: Lesny
+repository-code: https://github.com/eliaslehner/SegQ
+license: MIT
+keywords:
+- microscopy
+- segmentation-quality-assessment
+- fib-sem
+- cryo-et
+- synchrotron-ct
+- bioimage-analysis
+- machine-learning
+references:
+- type: data
+  title: 'Machine Learning for Microscopy Hackathon 3 dataset: Evaluating performance of machine-learning based cryo-FIB lamella
+    segmentation'
+  authors:
+  - family-names: Berger
+    given-names: Casper
+  - family-names: Darrow
+    given-names: Michele
+  doi: 10.5281/zenodo.24786597
+  year: 2026
+  license: CC-BY-4.0
+- type: data
+  title: Test segmentations of Synaptic Vesicles from Cryo-ET Images of Mouse Hippocampal Tissue
+  authors:
+  - family-names: Glynn
+    given-names: Calina
+  - family-names: Csondor
+    given-names: Rebecca
+  - family-names: Smith
+    given-names: Jake
+  - family-names: Pennington
+    given-names: Avery
+  - family-names: Grange
+    given-names: Michael
+  - family-names: Case
+    given-names: Matthew
+  - family-names: Katsini
+    given-names: Ana
+  - family-names: Adebo
+    given-names: Dolapo
+  doi: 10.5281/zenodo.24830753
+  year: 2025
+  license: CC0-1.0
+- type: data
+  title: Syncrotron-CT crops of Human Placental Tissue Segmentation Dataset
+  authors:
+  - family-names: Adebo
+    given-names: Dolapo
+  - family-names: Kersley
+    given-names: Sam
+  - family-names: Pennington
+    given-names: Avery
+  - family-names: Darrow
+    given-names: Michele
+  doi: 10.5281/zenodo.24831145
+  year: 2026
+  license: CC0-1.0
