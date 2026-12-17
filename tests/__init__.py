@@ -1,0 +1,1 @@
+"""SegQ test suite."""

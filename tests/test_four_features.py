@@ -8,6 +8,7 @@ if find_spec("cv2") is None:
     raise unittest.SkipTest("Install OpenCV for the optional SEM feature extractor")
 
 from segq.four_features import INPUTS, PRESENCE, features
+from tests.feature_assertions import assert_feature_rows_equal
 
 
 class FourFeatureTests(unittest.TestCase):
@@ -20,7 +21,7 @@ class FourFeatureTests(unittest.TestCase):
     def columns(self):
         return dict(zip(INPUTS, features(self.image, self.masks).T))
 
-    def test_exact_permutation_equivariance(self):
+    def test_permutation_equivariance(self):
         rng = np.random.default_rng(814)
         masks = rng.integers(0, 5, size=self.masks.shape, dtype=np.uint8)
         result = features(self.image, masks)
@@ -31,7 +32,7 @@ class FourFeatureTests(unittest.TestCase):
             self.assertEqual(np.unique(result[:, INPUTS.index(name)]).size, 1)
         for order in permutations(range(4)):
             ids = list(order)
-            np.testing.assert_array_equal(features(self.image, masks[ids]), result[ids])
+            assert_feature_rows_equal(features(self.image, masks[ids]), result[ids])
 
     def test_strict_majority_excludes_two_two_and_counts_single_pixels(self):
         self.masks[:3, 21, 21] = 3

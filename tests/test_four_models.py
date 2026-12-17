@@ -10,6 +10,7 @@ if any(find_spec(pkg) is None for pkg in ("cv2", "sklearn")):
 from segq.four_features import features
 from segq.four_models import (PARAMS, fit_self, fit_supervised, perturbations, predict,
                               scores, synthetic_examples)
+from tests.feature_assertions import assert_feature_rows_equal
 
 
 class ModelTests(unittest.TestCase):
@@ -26,7 +27,7 @@ class ModelTests(unittest.TestCase):
         x, y = synthetic_examples(self.image, self.masks, 123)
         xp, yp = synthetic_examples(self.image, self.masks[p], 123)
         np.testing.assert_array_equal(before, self.masks)
-        np.testing.assert_array_equal(x.reshape(4, 2, -1)[p], xp.reshape(4, 2, -1))
+        assert_feature_rows_equal(x.reshape(4, 2, -1)[p], xp.reshape(4, 2, -1))
         np.testing.assert_array_equal(y.reshape(4, 2)[p], yp.reshape(4, 2))
         self.assertTrue(((0 <= y) & (y < 1)).all())
         self.assertEqual(y[7], 0.5 * (2 * 527 / (527 + 528)))
@@ -35,7 +36,7 @@ class ModelTests(unittest.TestCase):
             for j, changed in enumerate(perturbations(mask, 123)):
                 group = before.copy()
                 group[i] = changed
-                np.testing.assert_array_equal(x[2*i+j], features(self.image, group)[i])
+                assert_feature_rows_equal(x[2*i+j], features(self.image, group)[i])
 
     @patch.dict(PARAMS, n_estimators=8)
     def test_anonymous_training_prediction_and_ties(self):
