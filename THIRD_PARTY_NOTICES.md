@@ -14,7 +14,7 @@ Casper Berger and Michele Darrow (2026). [Machine Learning for Microscopy Hackat
 
 We grouped the public image identifiers into [batches](splits/fibsem.csv), computed features from images and masks, and used 125 public answers to train the [E1 ranker](research/MODEL_CARD.md). The [training manifest](research/four-combined/freeze.json) records the inputs and checksums. SegQ reports aggregate measurements from the public data.
 
-The [project summary](submission/SegQ-Summary.pdf) and [video pitch](submission/SegQ-Pitch.mp4) show examples adapted from Berger and Darrow's images and masks under CC BY 4.0. We cropped the images, adjusted contrast and added color overlays, review tiles and annotations. The soundtrack uses excerpts from our team's TU Wien presentation. The [English captions](submission/SegQ-Pitch.en.srt) follow the edited audio.
+The [README figure](docs/assets/review.jpg), [social preview](docs/assets/social-preview.png), [project summary](submission/SegQ-Summary.pdf) and [video pitch](submission/SegQ-Pitch.mp4) show examples adapted from Berger and Darrow's images and masks under CC BY 4.0. We cropped the images, adjusted contrast and added color overlays, review tiles and annotations. The soundtrack uses excerpts from our team's TU Wien presentation. The [English captions](submission/SegQ-Pitch.en.srt) follow the edited audio.
 
 When sharing material covered by CC BY 4.0, credit the creators, link to the source and license, and indicate any changes. The authors also specify a [challenge rule](challenge.md) prohibiting use of Zenodo 21804785 to identify the corrected masks.
 
